@@ -1,367 +1,136 @@
-<!--<!doctype html><html><body><p>Temporarily offline.</p></body></html>-->
-
 <!DOCTYPE html>
 <html lang="hu">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gréta & David</title>
-
+<title>Amor Eterno</title>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap');
-
-  :root {
-    --bg: #1a1a1a;
-    --gold: #d9c9a3;
-    --cream: #e9e2d0;
-    --line: #4a4530;
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  body {
-    margin: 0;
-    min-height: 100vh;
-    padding: 40px 16px;
-    display: flex;
-    justify-content: center;
-    background: var(--bg);
-    color: var(--cream);
-    font-family: "Cormorant Garamond", serif;
-  }
-
-  .card {
-    width: 100%;
-    max-width: 440px;
-    padding: 32px 24px 48px;
-    text-align: center;
-    border: 1px solid var(--line);
-  }
-
-  .flags {
-    position: fixed;
-    top: 16px;
-    right: 16px;
-    z-index: 10;
-    display: flex;
-    gap: 8px;
-  }
-
-  .flags button {
-    padding: 4px 8px;
-    border: 1px solid var(--line);
-    border-radius: 4px;
-    background: transparent;
-    color: var(--gold);
-    cursor: pointer;
-    font-size: 20px;
-    line-height: 1;
-    opacity: 0.65;
-    transition: opacity 0.2s, border-color 0.2s;
-  }
-
-  .flags button:hover {
-    border-color: var(--gold);
-    opacity: 1;
-  }
-
-  .flags button.active {
-    border-color: var(--gold);
-    color: var(--gold);
-    opacity: 1;
-  }
-
-  h1 {
-    margin: 8px 0 4px;
-    color: var(--cream);
-    font-size: 38px;
-    font-weight: 500;
-    letter-spacing: 1px;
-  }
-
-  .subtitle {
-    margin: 4px 0 24px;
-    color: var(--gold);
-    font-family: "Great Vibes", cursive;
-    font-size: 26px;
-  }
-
-  .menu-images {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    align-items: center;
-    margin: 0 auto 28px;
-  }
-
-  .menu-images img {
-    width: 100%;
-    max-width: 260px;
-    height: auto;
-    border: 1px solid var(--line);
-    object-fit: contain;
-  }
-
-  hr {
-    width: 60%;
-    margin: 0 auto 28px;
-    border: none;
-    border-top: 1px solid var(--line);
-  }
-
-  .links {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-
-  .link-btn {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 14px;
-    padding: 16px 20px;
-    border: 1px solid var(--line);
-    color: var(--cream);
-    font-size: 17px;
-    letter-spacing: 1px;
-    text-decoration: none;
-    transition: border-color 0.2s, background 0.2s;
-  }
-
-  .link-btn:hover {
-    border-color: var(--gold);
-    background: rgba(217, 201, 163, 0.06);
-  }
-
-  .icon {
-    width: 20px;
-    height: 20px;
-    flex-shrink: 0;
-    fill: none;
-    stroke: var(--gold);
-    stroke-width: 1.4;
-  }
-
-  .address-section {
-    margin-top: 30px;
-    padding: 22px 16px;
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
-  }
-
-  .address-label {
-    margin-bottom: 8px;
-    color: var(--gold);
-    font-size: 14px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-  }
-
-  .address-text {
-    margin-bottom: 16px;
-    color: var(--cream);
-    font-size: 18px;
-    line-height: 1.4;
-    white-space: pre-line;
-  }
-
-  .copy-button {
-    padding: 10px 18px;
-    border: 1px solid var(--gold);
-    background: transparent;
-    color: var(--gold);
-    cursor: pointer;
-    font-family: "Cormorant Garamond", serif;
-    font-size: 16px;
-    letter-spacing: 1px;
-    transition: background 0.2s, color 0.2s;
-  }
-
-  .copy-button:hover {
-    background: var(--gold);
-    color: var(--bg);
-  }
-
-  .description {
-    max-width: 340px;
-    margin: 34px auto 0;
-    color: var(--cream);
-    font-size: 17px;
-    line-height: 1.5;
-    white-space: pre-line;
-  }
-
-  @media (max-width: 420px) {
-    body {
-      padding: 28px 12px;
-    }
-
-    .card {
-      padding: 32px 18px 38px;
-    }
-
-    h1 {
-      font-size: 34px;
-    }
-
-    .link-btn {
-      padding: 15px 14px;
-    }
-  }
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Jost:wght@300;400&display=swap');
+  :root { --bg:#fbf7ee; --burgundy:#8B1E1E; --black:#1a1a1a; --beige:#d9d0c1; --text:#3a3631; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:"Jost",sans-serif; font-weight:300; line-height:1.7; }
+  .watermark { position:fixed; inset:0; z-index:0; display:flex; align-items:center; justify-content:center; pointer-events:none; color:var(--beige); opacity:.13; mix-blend-mode:multiply; background-position:center; background-repeat:no-repeat; background-size:contain; }
+  .watermark.inline { opacity:.55; mix-blend-mode:normal; }
+  .watermark svg { width:min(90vw,520px); height:auto; }
+  .flags { position:fixed; top:14px; right:14px; z-index:10; display:flex; gap:8px; }
+  .flags button { padding:4px 8px; border:1px solid var(--beige); border-radius:4px; background:rgba(251,247,238,.9); cursor:pointer; font-size:20px; line-height:1; opacity:.6; transition:opacity .2s,border-color .2s; }
+  .flags button:hover,.flags button.active { opacity:1; border-color:var(--burgundy); }
+  main { position:relative; z-index:1; max-width:560px; margin:0 auto; padding:56px 22px 80px; text-align:center; }
+  .flourish { width:150px; color:var(--black); margin:0 auto 8px; display:block; }
+  h1,h2 { font-family:"Cinzel",serif; font-weight:500; text-transform:uppercase; letter-spacing:.28em; color:var(--burgundy); }
+  h1 { font-size:34px; margin:6px 0 4px; padding-left:.28em; }
+  h2 { font-size:17px; margin:0 0 18px; padding-left:.28em; }
+  .names { font-family:"Cinzel",serif; letter-spacing:.22em; text-transform:uppercase; color:var(--black); font-size:18px; margin:10px 0 2px; }
+  .subtitle { color:var(--burgundy); letter-spacing:.2em; text-transform:uppercase; font-size:13px; }
+  .tagline { margin-top:14px; letter-spacing:.18em; text-transform:uppercase; font-size:13px; color:var(--black); }
+  .menu-images { display:flex; flex-direction:column; gap:12px; align-items:center; margin:28px auto 0; }
+  .menu-images img { width:100%; max-width:260px; height:auto; border:1px solid var(--burgundy); object-fit:contain; }
+  hr { border:none; border-top:1px solid var(--burgundy); width:55%; margin:44px auto; opacity:.8; }
+  p { margin:0 auto; max-width:420px; }
+  .label { font-size:11px; letter-spacing:.25em; text-transform:uppercase; color:var(--burgundy); margin-top:14px; }
+  .value { font-size:18px; color:var(--black); }
+  .copy-button,.btn { display:inline-block; margin-top:14px; padding:10px 22px; border:1px solid var(--burgundy); background:transparent; color:var(--burgundy); font-family:"Jost",sans-serif; letter-spacing:.15em; text-transform:uppercase; font-size:12px; text-decoration:none; cursor:pointer; transition:background .2s,color .2s; }
+  .copy-button:hover,.btn:hover { background:var(--burgundy); color:var(--bg); }
+  .links { display:flex; flex-direction:column; gap:14px; margin-top:30px; }
+  .link-btn { display:flex; align-items:center; justify-content:center; gap:14px; padding:14px 18px; border:1px solid var(--burgundy); color:var(--black); text-decoration:none; letter-spacing:.1em; font-size:14px; background:rgba(251,247,238,.85); transition:background .2s; }
+  .link-btn:hover { background:rgba(139,30,30,.07); }
+  .icon { width:20px; height:20px; fill:none; stroke:var(--burgundy); stroke-width:1.4; flex-shrink:0; }
+  .faq-item { margin:0 auto 16px; max-width:420px; }
+  .faq-q { font-family:"Cinzel",serif; letter-spacing:.1em; color:var(--black); font-size:15px; }
+  .description { margin-top:12px; font-style:italic; }
+  .fade { opacity:0; transform:translateY(14px); transition:opacity .9s ease,transform .9s ease; }
+  .fade.show { opacity:1; transform:none; }
+  @media (max-width:420px) { h1{font-size:28px;} }
 </style>
 </head>
-
 <body>
-
+<div class="watermark" id="watermark"></div>
 <div class="flags">
   <button data-lang="hu" class="active" aria-label="Magyar">🇭🇺</button>
   <button data-lang="en" aria-label="English">🇬🇧</button>
-  <button data-lang="es" aria-label="Españ·±±ol">🇪🇸</button>
+  <button data-lang="es" aria-label="Español">🇪🇸</button>
 </div>
-
-<main class="card">
+<main>
+  <div id="flourish"></div>
   <h1 id="title"></h1>
-
+  <div class="names" id="names"></div>
   <div class="subtitle" id="subtitle"></div>
-
+  <div class="tagline" id="tagline"></div>
   <div class="menu-images" id="menu-images"></div>
-
-  <hr>
-
   <div class="links" id="links"></div>
-
-  <section class="address-section" id="address-section">
-    <div class="address-label" id="address-label"></div>
-    <div class="address-text" id="address-text"></div>
-    <button class="copy-button" id="copy-button" type="button"></button>
-  </section>
-
+  <hr>
+  <section class="fade" id="welcome"></section><hr>
+  <section class="fade" id="venue"></section><hr>
+  <section class="fade" id="rsvp"></section><hr>
+  <section class="fade" id="stay"></section><hr>
+  <section class="fade" id="faq"></section>
   <div class="description" id="description"></div>
 </main>
-
 <script>
-const data = {"id": "Gréta & David", "default_lang": "hu", "menu_images": ["im1.jpg", "im2.jpg"], "translations": {"hu": {"title": "Gréta & David", "subtitle": "A mi esküvőnk!", "description": " Nem kell ajÃ¡ndÃ©kozni... de kÃ©ne", "address": {"label": "HelyszÃ­n", "text": "Albertirsa, Fácán dűlő, 2730", "copy_button": "Cím másolása", "copied_message": "Kimásolva!"}, "links": [{"label": "Oszd meg velÃ¼nk a kÃ©peidet!", "icon": "camera", "url": "https://drive.google.com/drive/folders/1gJXd7m4a5drhk9AR4GeBDUUgQTx6t6NJ?usp=sharing"}, {"label": "NaptÃ¡r", "icon": "calendar", "url": "https://calendar.google.com/calendar/ical/2a4737bc826f89041daa58f5e5976f0fc23a0bea40f9dcaa81a819b0b0e58a09%40group.calendar.google.com/public/basic.ics"}, {"label": "HelyszÃ­n megnyitÃ¡sa a tÃ©rkÃ©pen", "icon": "location", "url": "https://maps.app.goo.gl/XzzkarPxTPiKpQnq8"}]}, "en": {"title": "GrÃ©ta & David", "subtitle": "Our wedding!", "description": "We will later replace this generic test, dw", "address": {"label": "Venue address", "text": "Albertirsa, Fácán dűlő, 2730", "copy_button": "Copy address", "copied_message": "Copied!"}, "links": [{"label": "Share your photos with us!", "icon": "camera", "url": "https://drive.google.com/drive/folders/1gJXd7m4a5drhk9AR4GeBDUUgQTx6t6NJ?usp=sharing"}, {"label": "Calendar", "icon": "calendar", "url": "https://calendar.google.com/calendar/ical/2a4737bc826f89041daa58f5e5976f0fc23a0bea40f9dcaa81a819b0b0e58a09%40group.calendar.google.com/public/basic.ics"}, {"label": "Open location in maps", "icon": "location", "url": "https://maps.app.goo.gl/XzzkarPxTPiKpQnq8"}]}, "es": {"title": "GrÃ©ta & David", "subtitle": "Â¡Nuestra boda!", "description": "Tu tranquilo, yo nervioso", "address": {"label": "UbicaciÃ³n", "text": "Albertirsa, Fácán dűlő, 2730", "copy_button": "Copiar direcciÃ³n", "copied_message": "Copiado!"}, "links": [{"label": "Comparte tus fotos con nosotros!", "icon": "camera", "url": "https://drive.google.com/drive/folders/1gJXd7m4a5drhk9AR4GeBDUUgQTx6t6NJ?usp=sharing"}, {"label": "Calendario", "icon": "calendar", "url": "https://calendar.google.com/calendar/ical/2a4737bc826f89041daa58f5e5976f0fc23a0bea40f9dcaa81a819b0b0e58a09%40group.calendar.google.com/public/basic.ics"}, {"label": "Abrir en Maps", "icon": "location", "url": "https://maps.app.goo.gl/XzzkarPxTPiKpQnq8"}]}}};
-
-const icons = {
-  camera: `
-    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M4 8h3l2-3h6l2 3h3v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V8z"/>
-      <circle cx="12" cy="13" r="3.5"/>
-    </svg>`,
-
-  calendar: `
-    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-      <rect x="3" y="5" width="18" height="16" rx="1"/>
-      <path d="M8 3v4M16 3v4M3 10h18"/>
-    </svg>`,
-
-  location: `
-    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M12 21s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12z"/>
-      <circle cx="12" cy="9" r="2.3"/>
-    </svg>`
+const data = {"default_lang": "hu", "background_image": "background.jpg", "translations": {"hu": {"images": ["img1.jpg", "img11.jpg"], "title": "Amor Eterno", "names": "Gréta & David", "subtitle": "A mi esküvőnk!", "tagline": "2027. május 8.", "description": "Nem kell ajándékozni... de kéne", "welcome": {"heading": "Kedves családunk és barátaink", "text": "Szeretettel várunk benneteket eskütételünkre, és az azt követő vacsorára és mulatságra."}, "venue": {"heading": "Helyszín", "place_label": "Helyszín", "place": "La Rose Vintage Ranch", "address_label": "Cím", "address": "Albertirsa, Fácán dűlő, 2730", "copy_button": "Cím másolása", "copied_message": "Kimásolva!"}, "rsvp": {"heading": "Visszajelzés", "text": "Kérjük, jelezz vissza, hogy ott leszel-e.", "deadline": "Határidő: [dátum]", "button": "Visszajelzés", "url": "https://example.com/rsvp"}, "stay": {"heading": "Szállás és közlekedés", "text": "[Szállás- és közlekedési tudnivalók ide.]"}, "faq": {"heading": "GYIK", "items": [{"q": "Dress code", "a": "Elegáns; bordó és fekete árnyalatok szívesen látottak."}, {"q": "Hozhatok kísérőt?", "a": "A meghívás a meghívón szereplő nevekre szól."}, {"q": "Lesz parkolás?", "a": "Persze"}]}, "links": [{"label": "Oszd meg velünk a képeidet!", "icon": "camera", "url": "https://drive.google.com/drive/folders/1gJXd7m4a5drhk9AR4GeBDUUgQTx6t6NJ?usp=sharing"}, {"label": "Naptár", "icon": "calendar", "url": "https://calendar.google.com/calendar/ical/2a4737bc826f89041daa58f5e5976f0fc23a0bea40f9dcaa81a819b0b0e58a09%40group.calendar.google.com/public/basic.ics"}, {"label": "Helyszín megnyitása a térképen", "icon": "location", "url": "https://maps.app.goo.gl/XzzkarPxTPiKpQnq8"}]}, "en": {"images": ["img2.jpg", "img22.jpg"], "title": "Amor Eterno", "names": "Gréta & David", "subtitle": "Our wedding!", "tagline": "8 May 2027", "description": "No gifts needed... but they would be nice", "welcome": {"heading": "Dear family and friends:", "text": "We look forward to welcoming you to our wedding ceremony, followed by dinner and a celebration."}, "venue": {"heading": "Venue", "place_label": "Venue", "place": "La Rose Vintage Ranch", "address_label": "Address", "address": "Albertirsa, Fácán dűlő, 2730", "copy_button": "Copy address", "copied_message": "Copied!"}, "rsvp": {"heading": "RSVP", "text": "Please let us know if you will be joining us.", "deadline": "Deadline: [date]", "button": "RSVP", "url": "https://example.com/rsvp"}, "stay": {"heading": "Accommodation & transport", "text": "[Accommodation and transport details here.]"}, "faq": {"heading": "FAQ", "items": [{"q": "Dress code", "a": "Elegant; shades of burgundy and black are welcome."}, {"q": "Can I bring a plus one?", "a": "The invitation applies to the names on the invite."}, {"q": "Is there parking?", "a": "Of course"}]}, "links": [{"label": "Share your photos with us!", "icon": "camera", "url": "https://drive.google.com/drive/folders/1gJXd7m4a5drhk9AR4GeBDUUgQTx6t6NJ?usp=sharing"}, {"label": "Calendar", "icon": "calendar", "url": "https://calendar.google.com/calendar/ical/2a4737bc826f89041daa58f5e5976f0fc23a0bea40f9dcaa81a819b0b0e58a09%40group.calendar.google.com/public/basic.ics"}, {"label": "Open location in maps", "icon": "location", "url": "https://maps.app.goo.gl/XzzkarPxTPiKpQnq8"}]}, "es": {"images": ["img3.jpg", "img33.jpg"], "title": "Amor Eterno", "names": "Gréta & David", "subtitle": "¡Nuestra boda!", "tagline": "8 de mayo de 2027", "description": "Tu tranquilo, yo nervioso", "welcome": {"heading": "Querida familia y amigos:", "text": "Esperamos verlos en nuestra boda, a la que le seguirá una cena y un parrandón"}, "venue": {"heading": "Lugar", "place_label": "Lugar", "place": "La Rose Vintage Ranch", "address_label": "Ubicación", "address": "Albertirsa, Fácán dűlő, 2730", "copy_button": "Copiar dirección", "copied_message": "¡Copiado!"}, "rsvp": {"heading": "Confirmación", "text": "Por favor, confirma tu asistencia.", "deadline": "Fecha límite: [fecha]", "button": "Confirmar", "url": "https://example.com/rsvp"}, "stay": {"heading": "Alojamiento y transporte", "text": "[Información de alojamiento y transporte aquí.]"}, "faq": {"heading": "Preguntas frecuentes", "items": [{"q": "Código de vestimenta", "a": "Elegante; tonos burdeos y negro son bienvenidos."}, {"q": "¿Puedo llevar acompañante?", "a": "Si tu nombre comienza con E y termina en mmanuel, si."}, {"q": "¿Hay estacionamiento?", "a": "Shi"}]}, "links": [{"label": "Comparte tus fotos con nosotros!", "icon": "camera", "url": "https://drive.google.com/drive/folders/1gJXd7m4a5drhk9AR4GeBDUUgQTx6t6NJ?usp=sharing"}, {"label": "Calendario", "icon": "calendar", "url": "https://calendar.google.com/calendar/ical/2a4737bc826f89041daa58f5e5976f0fc23a0bea40f9dcaa81a819b0b0e58a09%40group.calendar.google.com/public/basic.ics"}, {"label": "Abrir en Maps", "icon": "location", "url": "https://maps.app.goo.gl/XzzkarPxTPiKpQnq8"}]}}};
+const S = 'fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"';
+const art = {
+  flourish: `<svg class="flourish" viewBox="0 0 160 40" ${S}><path d="M80 34 C60 22 56 8 68 8 C74 8 78 12 80 17 C82 12 86 8 92 8 C104 8 100 22 80 34Z"/><path d="M10 20 C30 8 44 28 62 18"/><path d="M150 20 C130 8 116 28 98 18"/><circle cx="10" cy="20" r="1.5"/><circle cx="150" cy="20" r="1.5"/></svg>`,
+  watermark: `<svg viewBox="0 0 300 400" ${S}><circle cx="105" cy="60" r="22"/><circle cx="97" cy="58" r="4"/><circle cx="113" cy="58" r="4"/><path d="M105 64v6M99 76h12M102 76v5M108 76v5"/><path d="M105 82v70M105 100c-18 4-32 20-44 38M105 100c14 6 30 4 46-6"/><path d="M105 152c-14 40-30 80-34 130M105 152c18 30 36 64 40 130"/><circle cx="205" cy="70" r="22"/><circle cx="197" cy="68" r="4"/><circle cx="213" cy="68" r="4"/><path d="M205 74v6M199 86h12M202 86v5M208 86v5"/><path d="M178 52c0-30 54-30 54 0M175 56c-14 30-10 60-20 90M235 56c14 30 10 60 20 90"/><path d="M205 92v50M205 108c14 10 26 6 30-4M205 108c-10 14-28 18-44 26"/><path d="M205 142c-30 20-50 60-58 130M205 142c24 24 44 70 50 130"/><path d="M60 300c30 20 60 20 90 0M150 300c30 20 60 20 90 0"/></svg>`,
+  camera: `<svg class="icon" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V8z"/><circle cx="12" cy="13" r="3.5"/></svg>`,
+  calendar: `<svg class="icon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>`,
+  location: `<svg class="icon" viewBox="0 0 24 24"><path d="M12 21s7-7.5 7-12a7 7 0 1 0-14 0c0 4.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.3"/></svg>`
 };
-
-let currentLanguage = data.default_lang;
-
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
 function render(language) {
-  currentLanguage = language;
-
-  const page = data.translations[language];
-
+  const p = data.translations[language];
   document.documentElement.lang = language;
-  document.title = page.title;
-
-  document.getElementById("title").textContent = page.title;
-  document.getElementById("subtitle").textContent = page.subtitle;
-  document.getElementById("description").textContent = page.description || "";
-
-  const container = document.getElementById("menu-images");
-  container.innerHTML = "";
-
-  if (Array.isArray(data.menu_images) && data.menu_images.length) {
-    data.menu_images.forEach((src) => {
-      const img = document.createElement("img");
-      img.className = "menu-image";
-      img.src = src;
-      img.alt = "";
-      container.appendChild(img);
-    });
-    container.style.display = "flex";
-  } else {
-    container.style.display = "none";
-  }
-
-  const addressSection = document.getElementById("address-section");
-
-  if (page.address && page.address.text) {
-    addressSection.style.display = "block";
-
-    document.getElementById("address-label").textContent = page.address.label || "";
-    document.getElementById("address-text").textContent = page.address.text;
-    document.getElementById("copy-button").textContent =
-      page.address.copy_button || "Copy";
-  } else {
-    addressSection.style.display = "none";
-  }
-
-  const linksElement = document.getElementById("links");
-  linksElement.innerHTML = "";
-
-  page.links.forEach((link) => {
-    const button = document.createElement("a");
-
-    button.className = "link-btn";
-    button.href = link.url;
-    button.target = "_blank";
-    button.rel = "noopener noreferrer";
-
-    const icon = icons[link.icon] || "";
-    button.innerHTML = icon + `<span>${link.label}</span>`;
-
-    linksElement.appendChild(button);
+  document.title = p.title;
+  document.getElementById("flourish").innerHTML = art.flourish;
+  const wm = document.getElementById("watermark");
+  if (data.background_image) { wm.innerHTML = ""; wm.classList.remove("inline"); wm.style.backgroundImage = `url("${data.background_image}")`; }
+  else { wm.innerHTML = art.watermark; wm.classList.add("inline"); }
+  document.getElementById("title").textContent = p.title;
+  document.getElementById("names").textContent = p.names;
+  document.getElementById("subtitle").textContent = p.subtitle;
+  document.getElementById("tagline").textContent = p.tagline;
+  document.getElementById("description").textContent = p.description || "";
+  const imgs = document.getElementById("menu-images");
+  imgs.replaceChildren();
+  (p.images || []).forEach(src => { const img = document.createElement("img"); img.src = src; img.alt = ""; imgs.appendChild(img); });
+  imgs.style.display = (p.images && p.images.length) ? "flex" : "none";
+  const links = document.getElementById("links");
+  links.replaceChildren();
+  p.links.forEach(l => {
+    const a = el("a", "link-btn");
+    a.href = l.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+    a.innerHTML = art[l.icon] || "";
+    a.appendChild(el("span", "", l.label));
+    links.appendChild(a);
   });
-
-  document.querySelectorAll(".flags button").forEach((button) => {
-    button.classList.toggle("active", button.dataset.lang === language);
+  document.getElementById("welcome").replaceChildren(el("h2","",p.welcome.heading), el("p","",p.welcome.text));
+  const v = p.venue, venue = document.getElementById("venue");
+  venue.replaceChildren(el("h2","",v.heading), el("div","label",v.place_label), el("div","value",v.place), el("div","label",v.address_label), el("div","value",v.address));
+  const copy = el("button", "copy-button", v.copy_button); copy.type = "button";
+  copy.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(v.address); copy.textContent = v.copied_message; setTimeout(() => { copy.textContent = v.copy_button; }, 2000); }
+    catch (e) { copy.textContent = v.copy_button; }
   });
+  venue.appendChild(copy);
+  const rsvp = document.getElementById("rsvp");
+  rsvp.replaceChildren(el("h2","",p.rsvp.heading), el("p","",p.rsvp.text), el("div","label",p.rsvp.deadline));
+  const rb = el("a", "btn", p.rsvp.button); rb.href = p.rsvp.url; rb.target = "_blank"; rb.rel = "noopener noreferrer";
+  rsvp.appendChild(rb);
+  document.getElementById("stay").replaceChildren(el("h2","",p.stay.heading), el("p","",p.stay.text));
+  const faq = document.getElementById("faq");
+  faq.replaceChildren(el("h2","",p.faq.heading));
+  p.faq.items.forEach(it => { const d = el("div","faq-item"); d.appendChild(el("div","faq-q",it.q)); d.appendChild(el("div","",it.a)); faq.appendChild(d); });
+  document.querySelectorAll(".flags button").forEach(b => b.classList.toggle("active", b.dataset.lang === language));
+  observe();
 }
-
-document.getElementById("copy-button").addEventListener("click", async () => {
-  const page = data.translations[currentLanguage];
-
-  if (!page.address || !page.address.text) {
-    return;
-  }
-
-  const copyButton = document.getElementById("copy-button");
-  const normalText = page.address.copy_button || "Copy";
-  const copiedText = page.address.copied_message || "Copied!";
-
-  try {
-    await navigator.clipboard.writeText(page.address.text);
-
-    copyButton.textContent = copiedText;
-
-    setTimeout(() => {
-      copyButton.textContent = normalText;
-    }, 2000);
-  } catch (error) {
-    copyButton.textContent = normalText;
-  }
-});
-
-document.querySelectorAll(".flags button").forEach((button) => {
-  button.addEventListener("click", () => {
-    render(button.dataset.lang);
-  });
-});
-
+let io;
+function observe() {
+  if (!("IntersectionObserver" in window)) { document.querySelectorAll(".fade").forEach(e => e.classList.add("show")); return; }
+  io = io || new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("show"); io.unobserve(e.target); } }), { threshold: 0.12 });
+  document.querySelectorAll(".fade:not(.show)").forEach(e => io.observe(e));
+}
+document.querySelectorAll(".flags button").forEach(b => b.addEventListener("click", () => render(b.dataset.lang)));
 render(data.default_lang);
 </script>
-
 </body>
 </html>
